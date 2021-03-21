@@ -44,7 +44,7 @@ The configuration of the Blog uses the `blog.config.js` file in the root directo
   googleAnalytics: 'UA-110371817-3',
 
   // show article views, 
-  // submit your domain name here to use: https://github.com/unix/views-show/blob/master/src/domains.yml
+  // submit your domain name here to use: https://github.com/unix/views/blob/master/src/domains.json
   enableViews: false,
   
   // layout styles 
